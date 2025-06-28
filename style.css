@@ -1,5 +1,9 @@
 @import "tailwindcss";
-/* @import "tailwindcss/preflight";
-@import "tailwindcss/utilities"; */
 
-/* @import "tailwindcss"; */
+
+
+
+/*
+  If you want to use CSS variables for colors, define them in tailwind.config.js using a plugin.
+  Example provided below.
+*/
