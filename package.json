@@ -5,6 +5,7 @@
     "vite": "^7.0.0"
   },
   "dependencies": {
+    "swiper": "^11.2.10",
     "tailwindcss": "^4.1.11"
   },
   "scripts": {

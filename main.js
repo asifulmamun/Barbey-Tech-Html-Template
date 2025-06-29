@@ -1,7 +1,23 @@
-// main.js
-// Example: Show an alert and log to console to confirm JS is working
-document.addEventListener('DOMContentLoaded', function() {
-    console.log('main.js is loaded and working!');
-    // Example: Uncomment to test alert
-    // alert('main.js is working!');
+// import Swiper JS
+import Swiper from 'swiper';
+// import Swiper styles
+import 'swiper/css';
+
+// Initialize Swiper
+const swiper = new Swiper('.swiper', {
+  loop: true,
+  pagination: {
+    el: '.swiper-pagination',
+    clickable: true,
+  },
+  navigation: {
+    nextEl: '.swiper-button-next',
+    prevEl: '.swiper-button-prev',
+  },
+  scrollbar: {
+    el: '.swiper-scrollbar',
+    draggable: true,
+  },
+  slidesPerView: 1,
+  spaceBetween: 20
 });
