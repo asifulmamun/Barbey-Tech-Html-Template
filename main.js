@@ -1,8 +1,8 @@
 // import Swiper JS
-import Swiper from 'swiper';
-// import Swiper from 'swiper/bundle';
-import 'swiper/css';
-// import 'swiper/css/bundle';
+// import Swiper from 'swiper';
+import Swiper from 'swiper/bundle';
+// import 'swiper/css';
+import 'swiper/css/bundle';
 
 // Initialize Swiper
 const swiper = new Swiper('.swiper', {
